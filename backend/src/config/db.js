@@ -1,9 +1,9 @@
 const mongoose = require("mongoose");
 const { mongodbURL } = require("../secret");
 
-const connectDB= async (option={})=>{
+const connectDB= async (options={})=>{
     try {
-        await mongoose.connect(mongodbURL,option);
+        await mongoose.connect(mongodbURL,options);
         console.log("Connected to DB")
 
         mongoose.connection.on('error',(error)=>{

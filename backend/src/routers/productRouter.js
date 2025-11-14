@@ -2,7 +2,7 @@ const express = require("express");
 const productRouter = express.Router();
 
 
-productRouter.get('/products',isLoggedIn,(req,res)=>{
+productRouter.get('/products',(req,res)=>{
     res.status(200).send({
         message: "product lists",
         products: products
